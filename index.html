@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="NL">
+
+<head>
+    <meta charset="utf-8">
+    <title>Mijn webpagina</title>
+    <script src="https://code.jquery.com/jquery-3.1.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#verzendknop").click(function () {
+                var Voornaam = $("#idnaam").val();
+                var Achternaam = $("#idachternaam").val();
+                var emailadres = $("#idemailadres").val();
+                var bericht = $("#idbericht").val();
+                window.alert(
+                    "Bedankt voor uw inschrijving " +
+                    "\n\nNaam: " + Voornaam +
+                    " " + Achternaam +
+                    "\n\nnieuwsbrief wordt gestuurd naar het " +
+                    "\ne-mailadres: " + emailadres +
+                    "\n\nMijn bericht is: " + bericht
+                );
+            });
+        });
+    </script>
+
+    <style>
+        #idnaam,
+        #idachternaam,
+        #idemailadres,
+        #idbericht {
+            width: 50%;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        .kop {
+            width: 10%;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .tekst {
+            width: 75%;
+        }
+
+        .value {
+            width: 65%;
+            text-align: left;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+.knop {
+    width: 25%;
+}
+        footer {
+            height: 75px;
+            background-color: black;
+            color: white;
+            margin-top: 350px;
+            padding: 10px 0 0 10px;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        h2 {
+            text-align: left;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+    </style>
+</head>
+
+<body>
+
+                <h2>Inschrijving nieuwsbrief</h2>
+    <table class="tekst">
+
+        <tr class="tekst">
+            <td class="kop">Uw voornaam</td>
+            <td class="value"><input type="text" id="idnaam" required></td>
+        </tr>
+        <tr class="tekst">
+            <td class="kop">Uw achternaam</td>
+            <td class="value"><input type="text" id="idachternaam" required></td>
+        </tr>
+        <tr class="tekst">
+            <td class="kop">Uw e-mailadres</td>
+            <td class="value"><input type="email" id="idemailadres" required></td>
+        </tr>
+        <tr class="tekst">
+            <td class="kop">Uw bericht</td>
+            <td class="value"><input type="text" id="idbericht" required></td>
+        </tr>
+        <tr class="tekst"><td></td>
+           <td class="knop"><input id="verzendknop" name="knop" type="button" value="Verzenden"></td>
+        </tr>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>© 2025 Henk Tijssen</footer>
+
+
+</body>
+
+</html>
